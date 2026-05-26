@@ -1,18 +1,6 @@
-# Ambiente virtual
-venv/
-
-# Variáveis sensíveis
 .env
-
-# Cache Python
+data/
+*.xlsx
+*.csv
 __pycache__/
-*.pyc
 
-# Arquivos Excel
-data/*.xlsx
-
-# VSCode
-.vscode/
-
-# Logs
-*.log
